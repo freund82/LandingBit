@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО ЮА Бизнес и туризм - Туры в Египет</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">ООО ЮА Бизнес и туризм</div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📞</span>
+                    <a href="tel:+79637509709">+7 (963) 750-97-09</a>
+                </div>
+                <div class="contact-item">
+                    <span>🕐</span>
+                    <span>Ежедневно с 10:00 до 21:00</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Откройте для себя Египет</h1>
+            <p>Незабываемые путешествия в страну фараонов</p>
+            <a href="#form" class="cta-button">Оставить заявку</a>
+        </div>
+    </section>
+
+    <!-- About Egypt Section -->
+    <section class="egypt-info">
+        <div class="container">
+            <h2 class="section-title">Почему стоит выбрать Египет?</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🏛️ Богатая история</h3>
+                    <p>Погрузитесь в древнюю цивилизацию фараонов. Посетите величественные пирамиды Гизы, загадочный Сфинкс и легендарную Долину Царей. Каждый камень здесь хранит тысячелетнюю историю.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🏖️ Райские пляжи</h3>
+                    <p>Красное море с его кристально чистой водой и богатым подводным миром - идеальное место для дайвинга и снорклинга. Пляжи Хургады и Шарм-эль-Шейха поражают своей красотой.</p>
+                </div>
+                <div class="info-card">
+                    <h3>☀️ Идеальный климат</h3>
+                    <p>Круглый год солнечная погода, теплое море и минимальное количество осадков. Египет - это место, где можно наслаждаться отдыхом в любое время года.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🏨 Роскошные отели</h3>
+                    <p>Широкий выбор отелей от эконом до премиум класса. Все включено, высокий уровень сервиса и незабываемые виды на море или пустыню.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🍽️ Вкусная кухня</h3>
+                    <p>Попробуйте традиционные блюда египетской кухни: фалафель, кошари, свежие морепродукты и знаменитые восточные сладости.</p>
+                </div>
+                <div class="info-card">
+                    <h3>💰 Доступные цены</h3>
+                    <p>Египет предлагает отличное соотношение цены и качества. Вы получите незабываемый отдых по доступной цене с высоким уровнем комфорта.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="form-section" id="form">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Оставьте заявку на тур</h2>
+            <div class="form-container">
+                <h2>Свяжитесь с нами</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Расскажите о ваших пожеланиях к туру..."></textarea>
+                    </div>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="personalData" name="personalData" required>
+                            <label for="personalData">Я согласен(а) на предоставление персональных данных *</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required>
+                            <label for="privacyPolicy">Я согласен(а) с <a href="#" onclick="return false;">политикой конфиденциальности</a> *</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить заявку</button>
+                    <div class="error-message" id="errorMessage">
+                        Пожалуйста, отметьте оба согласия для отправки формы.
+                    </div>
+                    <div class="success-message" id="successMessage">
+                        Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <div class="footer-item">
+                    <h3>ООО ЮА Бизнес и туризм</h3>
+                    <p>Ваш надежный партнер в путешествиях</p>
+                </div>
+                <div class="footer-item">
+                    <h3>Контакты</h3>
+                    <p>📞 +7 (963) 750-97-09</p>
+                    <p>🕐 Ежедневно с 10:00 до 21:00</p>
+                </div>
+            </div>
+            <p style="margin-top: 20px; opacity: 0.8;">© 2024 ООО ЮА Бизнес и туризм. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
